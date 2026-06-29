@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EditText xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="50dp"
+    android:layout_height="60dp"
+    android:layout_margin="4dp"
+    android:background="@drawable/tile_background"
+    android:gravity="center"
+    android:inputType="textCapCharacters"
+    android:maxLength="1"
+    android:textColor="?android:attr/textColorPrimary"
+    android:textSize="26sp"
+    android:textStyle="bold"
+    android:focusable="true"
+    android:focusableInTouchMode="true" />

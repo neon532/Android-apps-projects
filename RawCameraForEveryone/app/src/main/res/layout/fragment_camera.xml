@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/camera_fragment_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000">
+
+    <TextureView
+        android:id="@+id/textureView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Ciemny ekran do efektu migawki -->
+    <View
+        android:id="@+id/blackOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:alpha="0"
+        android:visibility="gone" />
+
+    <!-- Suwak ISO -->
+    <SeekBar
+        android:id="@+id/isoSeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_margin="16dp"
+        android:max="31"
+        android:progress="5"
+        android:visibility="gone" />
+
+    <!-- Przycisk migawki -->
+    <ImageButton
+        android:id="@+id/shutterButton"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="80dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_menu_camera"
+        android:contentDescription="Shutter Button"
+        android:tint="#FFFFFF" />
+</FrameLayout>
+
+
+<FrameLayout
+android:id="@+id/camera_container"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<androidx.camera.view.PreviewView
+    android:id="@+id/preview_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
+
+<com.rafalgutkowski.rawcamera.camera.ui.FocusIndicatorView
+    android:id="@+id/focus_indicator"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center" />
+</FrameLayout>
+
+
+    <?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:id="@+id/camera_root"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<!-- Podgląd kamery -->
+<androidx.camera.view.PreviewView
+    android:id="@+id/previewView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
+
+<!-- Inne elementy UI, np. siatka pomocnicza, przyciski itp. -->
+<!-- ... -->
+
+<!-- Kontener na popupy trybów ustawienia (prawy górny róg) -->
+<FrameLayout
+    android:id="@+id/settingsPopupContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="end|top"
+    android:layout_margin="16dp"
+    android:background="#000000"
+    android:padding="8dp"
+    android:visibility="gone">
+
+    <!-- Tu dynamicznie będzie wstawiany widok ustawienia (lista opcji) -->
+
+</FrameLayout>
+
+</FrameLayout>
+
+
+<com.rafalgutkowski.rawcamera.camera.ui.controls.ApertureControlView
+android:id="@+id/aperture_control_view"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_margin="8dp"/>
+
+
+<com.rafalgutkowski.rawcamera.camera.ui.controls.ShutterSpeedControlView
+android:id="@+id/shutter_speed_control_view"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_margin="8dp"/>
+
+
+<com.rafalgutkowski.rawcamera.camera.ui.BitDepthControlView
+android:id="@+id/bit_depth_control_view"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="8dp"
+android:layout_gravity="center_horizontal" />
+
+
+<com.rafalgutkowski.rawcamera.camera.ui.BitDepthControlView
+android:id="@+id/bit_depth_control_view"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="12dp"
+android:layout_marginBottom="12dp"
+    />
+
+<com.rafalgutkowski.rawcamera.camera.ui.ExposureCompensationControlView
+android:id="@+id/exposure_compensation_control"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="12dp"
+android:layout_marginBottom="12dp" />
+
+
+<com.rafalgutkowski.rawcamera.camera.ui.FocusAreaModeControlView
+android:id="@+id/focus_area_mode_control"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_margin="8dp"
+android:layout_gravity="bottom|end"
+    />
+<com.rafalgutkowski.rawcamera.camera.ui.FocusModeControlView
+android:id="@+id/focusModeControl"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_margin="8dp"
+android:orientation="vertical"/>
+
+<ImageButton
+android:id="@+id/button_iso"
+android:layout_width="48dp"
+android:layout_height="48dp"
+android:background="@android:color/transparent"
+android:src="@drawable/ic_iso"
+android:contentDescription="@string/iso" />
+
+
+    Upewnij się, że masz layout exposure w XML
+    W Twoim fragment_camera.xml (czy w którym masz UI podglądu) musisz mieć wklejony ten kawałek:
+<include layout="@layout/view_exposure_control"/>
+
+    musisz dopilnować, to żeby w tym fragment_camera.xml faktycznie dodać kontrolki:
+<TextView
+android:id="@+id/labelExposure"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="EV: 0"
+android:textSize="16sp"
+android:layout_marginBottom="4dp"
+android:layout_gravity="center_horizontal"/>
+
+<SeekBar
+android:id="@+id/seekBarExposure"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"/>

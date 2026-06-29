@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- Podgląd kamery -->
+    <TextureView
+        android:id="@+id/textureView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Przycisk ustawień -->
+    <ImageButton
+        android:id="@+id/settingsButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:src="@drawable/ic_settings"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/settings"
+        android:tint="#FFFFFF" />
+
+    <!-- Kontener ogniskowej -->
+    <LinearLayout
+        android:id="@+id/focalLengthCirclesContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start|center_vertical"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Tekst ogniskowej -->
+        <TextView
+            android:id="@+id/currentFocalLengthText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:background="#80000000"
+            android:padding="12dp"
+            android:text="– mm"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <!-- Panel trybów fotograficznych -->
+    <GridLayout
+        android:id="@+id/modeControlsPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#CC000000"
+        android:columnCount="6"
+        android:rowCount="2"
+        android:padding="8dp"
+        android:layout_marginBottom="96dp"
+        android:elevation="4dp">
+
+        <!-- Tryb zdjęć -->
+        <com.rafalgutkowski.rawcamera.camera.ui.PhotoModeControlView
+            android:id="@+id/photoModeControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Tryb ostrości -->
+        <com.rafalgutkowski.rawcamera.camera.ui.FocusModeControlView
+            android:id="@+id/focusModeControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Obszar ostrości -->
+        <com.rafalgutkowski.rawcamera.camera.ui.FocusAreaControlView
+            android:id="@+id/focusAreaControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Kompensacja ekspozycji -->
+        <com.rafalgutkowski.rawcamera.camera.ui.ExposureCompensationControlView
+            android:id="@+id/exposureCompensationControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Ustawienie ISO -->
+        <com.rafalgutkowski.rawcamera.camera.ui.IsoControlView
+            android:id="@+id/isoControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Tryb pomiaru światła -->
+        <com.rafalgutkowski.rawcamera.camera.ui.MeteringModeControlView
+            android:id="@+id/meteringModeControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Tryb lampy błyskowej -->
+        <com.rafalgutkowski.rawcamera.camera.ui.FlashModeControlView
+            android:id="@+id/flashModeControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Balans bieli -->
+        <com.rafalgutkowski.rawcamera.camera.ui.WhiteBalanceControlView
+            android:id="@+id/whiteBalanceControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Detekcja twarzy -->
+        <com.rafalgutkowski.rawcamera.camera.ui.FaceDetectionControlView
+            android:id="@+id/faceDetectionControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Format zdjęcia -->
+        <com.rafalgutkowski.rawcamera.camera.ui.ImageFormatControlView
+            android:id="@+id/imageFormatControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- RAW+ toggle -->
+        <com.rafalgutkowski.rawcamera.camera.ui.RawPlusToggleView
+            android:id="@+id/rawPlusToggle"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+
+        <!-- Głębia bitowa -->
+        <com.rafalgutkowski.rawcamera.camera.ui.BitDepthControlView
+            android:id="@+id/bitDepthControl"
+            android:layout_width="64dp"
+            android:layout_height="64dp" />
+    </GridLayout>
+
+    <!-- Panel dolny -->
+    <LinearLayout
+        android:id="@+id/bottom_controls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#AA000000">
+
+        <!-- Podgląd ostatniego zdjęcia -->
+        <ImageView
+            android:id="@+id/lastPhotoPreview"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="centerCrop"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/image_preview_border" />
+
+        <!-- Przycisk wykonania zdjęcia -->
+        <ImageButton
+            android:id="@+id/btn_take_photo"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:background="@drawable/ic_camera_button"
+            android:contentDescription="@string/take_photo"
+            android:layout_marginEnd="24dp" />
+
+        <!-- Przełącznik trybu manualnego -->
+        <ToggleButton
+            android:id="@+id/modeToggle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textOn="MANUAL"
+            android:textOff="AUTO"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Pasek parametrów -->
+    <LinearLayout
+        android:id="@+id/photoParametersOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="8dp"
+        android:background="#CC000000"
+        android:layout_marginBottom="160dp">
+
+        <!-- ISO -->
+        <TextView
+            android:id="@+id/paramISO"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ISO: –"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Balans bieli -->
+        <TextView
+            android:id="@+id/paramWB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WB: –"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Przysłona -->
+        <TextView
+            android:id="@+id/paramAperture"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="F: –"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Czas migawki -->
+        <TextView
+            android:id="@+id/paramShutter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="S: –"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Kompensacja ekspozycji -->
+        <TextView
+            android:id="@+id/paramEV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EV: –"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Lampa błyskowa -->
+        <TextView
+            android:id="@+id/paramFlash"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Flash: –"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Format zdjęcia -->
+        <TextView
+            android:id="@+id/paramFormat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Format: –"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+    <!-- Ekran powitalny -->
+    <LinearLayout
+        android:id="@+id/welcome_screen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone"
+        android:padding="24dp"
+        android:background="#000000">
+
+        <!-- Tekst powitalny -->
+        <TextView
+            android:id="@+id/text_welcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_message"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Ikona kamery -->
+        <ImageView
+            android:id="@+id/camera_icon"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/ic_camera"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Przycisk startowy -->
+        <Button
+            android:id="@+id/btnTakePhoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zrób zdjęcie"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:background="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Sekcja manualnych suwaków -->
+    <LinearLayout
+        android:id="@+id/manual_controls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:background="#CC000000"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <!-- ISO -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ISO"
+            android:textColor="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/isoSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Czas migawki -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Czas (ms)"
+            android:textColor="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/shutterSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Ostrość -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Focus"
+            android:textColor="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/focusSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- Kontener zoomu -->
+    <LinearLayout
+        android:id="@+id/zoomContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:layout_gravity="center_horizontal|top" />
+
+</FrameLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout kontrolki wyboru trybu pomiaru światła -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Etykieta z emoji -->
+    <TextView
+        android:id="@+id/metering_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💡 Metering"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Widok kontrolki trybu pomiaru -->
+    <com.rafalgutkowski.rawcamera.ui.controls.MeteringModeControlView
+        android:id="@+id/metering_mode_control"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/metering_mode" />
+</merge>

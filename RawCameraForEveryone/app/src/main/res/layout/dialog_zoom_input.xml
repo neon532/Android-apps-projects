@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Etykieta ogniskowej (dynamiczna wartość z SeekBara) -->
+    <TextView
+        android:id="@+id/zoomValueText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wybrana ogniskowa: 26.0 mm"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp" />
+
+    <!-- Suwak ogniskowej -->
+    <SeekBar
+        android:id="@+id/zoomSeekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Separator -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="12dp" />
+
+    <!-- Pole ręcznego wpisu ogniskowej -->
+    <EditText
+        android:id="@+id/manualFocalInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Wpisz ogniskową (np. 130)"
+        android:inputType="numberDecimal"
+        android:padding="8dp"
+        android:background="@android:drawable/edit_text"
+        android:textColor="#000000"
+        android:textSize="14sp" />
+</LinearLayout>

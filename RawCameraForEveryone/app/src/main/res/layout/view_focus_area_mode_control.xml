@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Etykieta z emoji 🎯 -->
+    <TextView
+        android:id="@+id/labelFocusArea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎯 Focus Area"
+        android:textSize="16sp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:layout_gravity="center_vertical" />
+
+    <!-- Spinner wyboru trybu obszaru ostrości -->
+    <Spinner
+        android:id="@+id/focus_area_mode_spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:spinnerMode="dropdown"
+        android:padding="4dp" />
+
+</merge>

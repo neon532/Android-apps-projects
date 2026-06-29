@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scrabble Helper</string>
+
+    <string name="btn_become_tester">Support</string>
+    <string name="label_your_letters">YOUR LETTERS</string>
+    <string name="btn_search">FIND WORDS</string>
+    <string name="btn_reset">RESET</string>
+    <string name="tab_mine">Mine</string>
+    <string name="tab_plus_one">+1 Letter</string>
+    <string name="label_dark_mode">DARK MODE</string>
+    <string name="label_board_letters">BOARD LETTERS (TO CONNECT)</string>
+    <string name="board_hint_info">(Filling one tile is enough to connect)</string>
+    <string name="label_balanced_letters">Your letters are balanced</string>
+    <string name="dialog_exchange_msg_simple">Exchanging letter (%1$s) could unlock approx. 5 new words</string>
+
+    <string name="toast_min_letters">Type at least 3 letters</string>
+    <string name="toast_no_results">No words found in dictionary</string>
+    <string name="dialog_exchange_title">Exchange letters</string>
+    <string name="dialog_exchange_msg">Exchange %1$d letters:\n%2$s</string>
+    <string name="dialog_ok">OK</string>
+
+    <string name="btn_exchange">EXCHANGE</string>
+    <string name="suggestion_prompt">Not enough results? Check exchange:</string>
+
+    <string name="tester_email_hint">Enter your Gmail</string>
+    <string name="tester_submit">Submit</string>
+    <string name="tester_error_email">Enter a valid e-mail</string>
+    <string name="tester_success">Application sent!</string>
+    <string name="tester_error_server">Server error</string>
+    <string name="tester_error_conn">Connection error</string>
+    <string name="tester_mail_body">Support request from EN version. Please add me to testers group.</string>
+
+    <string name="tester_disclaimer">Support and Closed Testing: This project is part of my independent development work.
+If you would like to support the app and help make its Google Play release possible, you can join the closed testing program.
+
+To invite you to closed tests on Google Play, I need the Gmail address associated with your Google account.
+This email address will be used only to add you to the testing program and will not be used for any other purpose.
+
+How closed testing works: Google Play requires active testing before an app can be published.
+This means testers are expected to actively use the app for at least 14 days.
+
+To help with this process:
+
+the app will send one reminder notification per day after midnight,
+
+notifications are meant only to remind you about test activity,
+
+all notifications can be disabled at any time in the app settings.
+
+Your participation directly supports the development process and helps meet Google Play testing requirements.</string>
+    <string name="tester_accept_send">I AGREE AND SEND</string>
+
+    <string name="support_disclaimer">Information:Thank you for taking the time to support this project.
+Your Gmail address will be added to the Google Play closed testing group as soon as possible.
+
+Please remember to install or update the app via Google Play once you receive the testing invitation, as test activity is counted only for the Google Play version.
+
+Your email address will be used solely for beta testing purposes, including sending testing invitations and limited updates related to new versions.
+It will not be shared with third parties.</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widok kontrolek głębi bitowej RAW -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <RadioGroup
+        android:id="@+id/bit_depth_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Przycisk wyboru 12-bit -->
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12-bit"
+            android:tag="BIT_12" />
+
+        <!-- Przycisk wyboru 14-bit -->
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="14-bit"
+            android:tag="BIT_14" />
+
+        <!-- Przycisk wyboru 16-bit -->
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="16-bit"
+            android:tag="BIT_16" />
+    </RadioGroup>
+</merge>

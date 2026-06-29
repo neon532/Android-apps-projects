@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Rescue The Ball</string>
+
+    <string name="app_id">389623065746</string>
+
+    <string-array name="button_shapes_array">
+        <item>Circle</item>
+        <item>Square</item>
+        <item>Rounded Square</item>
+        <item>Triangle</item>
+        <item>Rounded Triangle</item>
+        <item>Diamond</item>
+        <item>Clover</item>
+        <item>Vertical Rectangle</item>
+        <item>Horizontal Rectangle</item>
+        <item>Donut (Ring)</item>
+        <item>Flames</item>
+    </string-array>
+
+    <string name="btn_help_google_play">Help to add this app to Google Play</string>
+
+    <string name="tester_dialog_title">Support &amp; Closed Testing</string>
+
+    <string name="tester_dialog_body">
+    <![CDATA[
+    <b>Support and Closed Testing</b><br/>
+    This project is part of my independent development work. If you would like to support the app and help make its Google Play release possible, you can join the closed testing program.<br/><br/>
+
+    <b>Google Play Invitation:</b><br/>
+    To invite you, I need the Gmail address associated with your Google account. It will be used <u>solely</u> to add you to the testing group and for limited updates regarding new versions.<br/><br/>
+
+    <b>How it works:</b><br/>
+    Google Play requires active testing for at least <b>14 days</b> before an app can be published. To help with this process:<br/>
+    • The app sends one reminder notification per day (after midnight).<br/>
+    • Notifications serve only to remind you about test activity.<br/>
+    • You can disable all notifications at any time in settings.<br/><br/>
+
+    <b>Important:</b><br/>
+    Test activity is counted only for the version installed or updated via <b>Google Play</b>. Please wait for the official invitation after submitting your email.<br/><br/>
+
+    Your participation directly helps meet Google’s requirements. Thank you for supporting this project!
+    ]]>
+</string>
+
+    <string name="btn_accept_send">I AGREE AND SEND</string>
+
+    <string name="toast_sent_success">Sent. Thank you!</string>
+
+    <string name="game_info_title">Rescue The Ball: Ultimate Reflex Challenge</string>
+    <string name="game_info_content">
+        Overview\n
+        Rescue The Ball is an addictive, fast-paced arcade game that tests your reflexes. Your mission is simple: keep the ball in play!\n\n
+        Rules\n
+        - Catching: Each ball caught earns 1 point.\n
+        - Lives: You start with 3 lives. Missing a ball costs 1 life.\n
+        - Leveling Up: Every 5 seconds speed increases.\n\n
+        Mechanics\n
+        - Chronos Effect: Trigger time-slowdown to react at extreme speeds.\n
+        - Level 100: Reaching Level 100 earns you the title of Ultimate Master!\n\n
+        Customization\n
+        Change button shapes, stroke colors, and UI size in Settings.
+    </string>
+
+    <string name="notification_title">Daily Scrabble Reminder</string>
+
+    <string name="notification_body">Hello! Maybe it\'s time to play?</string>
+</resources>

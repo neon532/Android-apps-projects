@@ -1,0 +1,6 @@
+<resources>
+    <color name="game_bg">#2c3e50</color>
+    <color name="btn_default">#ECF0F1</color>
+    <color name="btn_accent">#E74C3C</color>
+    <color name="black">#000000</color>
+</resources>

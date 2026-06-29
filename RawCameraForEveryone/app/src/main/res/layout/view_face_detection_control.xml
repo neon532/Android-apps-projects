@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Przełącznik wykrywania twarzy -->
+    <ToggleButton
+        android:id="@+id/toggleFaceDetection"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textOn="😎 Face ON"
+        android:textOff="😶‍🌫️ Face OFF"
+        android:checked="false"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="6dp"
+        android:textSize="15sp"
+        android:minWidth="0dp"
+        android:minHeight="0dp" />
+
+    <!-- Opis silnika wykrywania -->
+    <TextView
+        android:id="@+id/textEngine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Engine: ML_KIT"
+        android:textSize="14sp" />
+
+</merge>

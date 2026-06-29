@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/menu_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E60A0E14"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/main_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:text="RESCUE THE BALL"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="ADJUST PADDLE HEIGHT"
+        android:textColor="#BDC3C7"
+        android:textSize="14sp" />
+
+    <SeekBar
+        android:id="@+id/seek_paddle_height"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:max="100"
+        android:progress="20" />
+
+    <Button
+        android:id="@+id/btn_start"
+        android:layout_width="260dp"
+        android:layout_height="65dp"
+        android:layout_marginBottom="15dp"
+        android:text="START GAME"
+        app:backgroundTint="#E74C3C"
+        app:cornerRadius="12dp" />
+
+    <Button
+        android:id="@+id/btnDevJump"
+        android:layout_width="260dp"
+        android:layout_height="65dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginBottom="0dp"
+        android:text="JUMP TO LEVEL 99"
+        android:visibility="gone"
+        android:backgroundTint="#FF5722"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="12dp" />
+
+    <Button
+        android:id="@+id/btn_config_stroke"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="260dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"
+        android:text="SETTINGS"
+        android:textColor="#FFFFFF"
+        app:strokeColor="#FFFFFF"
+        app:cornerRadius="12dp" />
+
+    <Button
+        android:id="@+id/btn_leaderboard"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="260dp"
+        android:layout_height="55dp"
+        android:layout_marginBottom="15dp"
+        android:text="LEADERBOARD"
+        android:textColor="#3498DB"
+        app:strokeColor="#3498DB"
+        app:cornerRadius="12dp" />
+
+    <Button
+        android:id="@+id/btnInfo"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="260dp"
+        android:layout_height="55dp"
+        android:text="INFO"
+        android:textColor="#FFFFFF"
+        app:strokeColor="#FFFFFF"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+</PreferenceScreen><?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<ImageView
+    android:id="@+id/board_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scaleType="centerCrop"
+    android:src="@drawable/plansza_numeracja_pol_do_skanu" />
+
+<TextView
+    android:id="@+id/f1"
+    style="@style/GameField"
+    android:text="1"
+    android:tag="1"
+    app:layout_constraintLeft_toLeftOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    android:layout_marginStart="215dp"
+    android:layout_marginTop="265dp" />
+
+<TextView android:id="@+id/f2" style="@style/GameField" android:text="2" android:tag="2"
+    app:layout_constraintRight_toLeftOf="@id/f1" app:layout_constraintTop_toTopOf="@id/f1" />
+
+<TextView android:id="@+id/f3" style="@style/GameField" android:text="3" android:tag="3"
+    app:layout_constraintRight_toLeftOf="@id/f2" app:layout_constraintTop_toTopOf="@id/f2" />
+
+<TextView android:id="@+id/f4" style="@style/GameField" android:text="4" android:tag="4"
+    app:layout_constraintRight_toLeftOf="@id/f3" app:layout_constraintTop_toTopOf="@id/f3" />
+
+<TextView android:id="@+id/f5" style="@style/GameField" android:text="5" android:tag="5"
+    app:layout_constraintRight_toLeftOf="@id/f4" app:layout_constraintTop_toTopOf="@id/f4" />
+
+<TextView android:id="@+id/f6" style="@style/GameField" android:text="6" android:tag="6"
+    app:layout_constraintBottom_toTopOf="@id/f5" app:layout_constraintLeft_toLeftOf="@id/f5" />
+
+<TextView android:id="@+id/f7" style="@style/GameField" android:text="7" android:tag="7"
+    app:layout_constraintBottom_toTopOf="@id/f6" app:layout_constraintLeft_toLeftOf="@id/f6" />
+
+<TextView android:id="@+id/f8" style="@style/GameField" android:text="8" android:tag="8"
+    app:layout_constraintBottom_toTopOf="@id/f7" app:layout_constraintLeft_toLeftOf="@id/f7" />
+
+<TextView android:id="@+id/f9" style="@style/GameField" android:text="9" android:tag="9"
+    app:layout_constraintBottom_toTopOf="@id/f8" app:layout_constraintLeft_toLeftOf="@id/f8" />
+
+<TextView android:id="@+id/f10" style="@style/GameField" android:text="10" android:tag="10"
+    app:layout_constraintLeft_toRightOf="@id/f9" app:layout_constraintTop_toTopOf="@id/f9" />
+
+<TextView android:id="@+id/f11" style="@style/GameField" android:text="11" android:tag="11"
+    app:layout_constraintLeft_toRightOf="@id/f10" app:layout_constraintTop_toTopOf="@id/f10" />
+
+<TextView android:id="@+id/f12" style="@style/GameField" android:text="12" android:tag="12"
+    app:layout_constraintLeft_toRightOf="@id/f11" app:layout_constraintTop_toTopOf="@id/f11" />
+
+<TextView android:id="@+id/f13" style="@style/GameField" android:text="13" android:tag="13"
+    app:layout_constraintLeft_toRightOf="@id/f12" app:layout_constraintTop_toTopOf="@id/f12" />
+
+<TextView android:id="@+id/f14" style="@style/GameField" android:text="14" android:tag="14"
+    app:layout_constraintLeft_toRightOf="@id/f13" app:layout_constraintTop_toTopOf="@id/f13" />
+
+<TextView android:id="@+id/f15" style="@style/GameField" android:text="15" android:tag="15"
+    app:layout_constraintLeft_toRightOf="@id/f14" app:layout_constraintTop_toTopOf="@id/f14" />
+
+<TextView android:id="@+id/f16" style="@style/GameField" android:text="16" android:tag="16"
+    app:layout_constraintLeft_toRightOf="@id/f15" app:layout_constraintTop_toTopOf="@id/f15" />
+
+<TextView android:id="@+id/f17" style="@style/GameField" android:text="17" android:tag="17"
+    app:layout_constraintLeft_toRightOf="@id/f16" app:layout_constraintTop_toTopOf="@id/f16" />
+
+<TextView android:id="@+id/f18" style="@style/GameField" android:text="18" android:tag="18"
+    app:layout_constraintTop_toBottomOf="@id/f17" app:layout_constraintLeft_toLeftOf="@id/f17" />
+
+<TextView android:id="@+id/f19" style="@style/GameField" android:text="19" android:tag="19"
+    app:layout_constraintTop_toBottomOf="@id/f18" app:layout_constraintLeft_toLeftOf="@id/f18" />
+
+<TextView android:id="@+id/f20" style="@style/GameField" android:text="20" android:tag="20"
+    app:layout_constraintLeft_toRightOf="@id/f19" app:layout_constraintTop_toTopOf="@id/f19" />
+
+<TextView android:id="@+id/f21" style="@style/GameField" android:text="21" android:tag="21"
+    app:layout_constraintLeft_toRightOf="@id/f20" app:layout_constraintTop_toTopOf="@id/f20" />
+
+<TextView android:id="@+id/f28" style="@style/GameField" android:text="28" android:tag="28"
+    app:layout_constraintLeft_toRightOf="@id/f21" android:layout_marginStart="294dp" app:layout_constraintTop_toTopOf="@id/f21" />
+
+<TextView android:id="@+id/f29" style="@style/GameField" android:text="29" android:tag="29"
+    app:layout_constraintTop_toBottomOf="@id/f28" app:layout_constraintLeft_toLeftOf="@id/f28" />
+
+<TextView android:id="@+id/f30" style="@style/GameField" android:text="30" android:tag="30"
+    app:layout_constraintTop_toBottomOf="@id/f29" app:layout_constraintLeft_toLeftOf="@id/f29" />
+
+<TextView android:id="@+id/f31" style="@style/GameField" android:text="31" android:tag="31"
+    app:layout_constraintRight_toLeftOf="@id/f30" app:layout_constraintTop_toBottomOf="@id/f30" android:layout_marginTop="20dp" />
+
+<TextView android:id="@+id/f32" style="@style/GameField" android:text="32" android:tag="32"
+    app:layout_constraintTop_toBottomOf="@id/f31" app:layout_constraintLeft_toLeftOf="@id/f31" />
+
+<TextView android:id="@+id/f33" style="@style/GameField" android:text="33" android:tag="33"
+    app:layout_constraintLeft_toRightOf="@id/f32" android:layout_marginStart="40dp" app:layout_constraintTop_toTopOf="@id/f32" />
+
+<TextView android:id="@+id/f34" style="@style/GameField" android:text="34" android:tag="34"
+    app:layout_constraintLeft_toRightOf="@id/f33" app:layout_constraintTop_toTopOf="@id/f33" />
+
+<TextView android:id="@+id/f35" style="@style/GameField" android:text="35" android:tag="35"
+    app:layout_constraintBottom_toTopOf="@id/f34" app:layout_constraintLeft_toLeftOf="@id/f34" />
+
+<TextView android:id="@+id/f36" style="@style/GameField" android:text="36" android:tag="36"
+    app:layout_constraintTop_toBottomOf="@id/f34" app:layout_constraintLeft_toLeftOf="@id/f34" />
+
+<TextView android:id="@+id/f37" style="@style/GameField" android:text="37" android:tag="37"
+    app:layout_constraintTop_toBottomOf="@id/f36" app:layout_constraintLeft_toLeftOf="@id/f36" />
+
+<TextView android:id="@+id/f38" style="@style/GameField" android:text="38" android:tag="38"
+    app:layout_constraintBottom_toTopOf="@id/f37" app:layout_constraintLeft_toRightOf="@id/f37" android:layout_marginStart="5dp" />
+
+<TextView android:id="@+id/f39" style="@style/GameField" android:text="39" android:tag="39"
+    app:layout_constraintTop_toBottomOf="@id/f37" app:layout_constraintLeft_toLeftOf="@id/f37" />
+
+<TextView android:id="@+id/f40" style="@style/GameField" android:text="40" android:tag="40"
+    app:layout_constraintTop_toBottomOf="@id/f39" app:layout_constraintLeft_toLeftOf="@id/f39" />
+
+<TextView android:id="@+id/f41" style="@style/GameField" android:text="41" android:tag="41"
+    app:layout_constraintLeft_toRightOf="@id/f40" app:layout_constraintTop_toTopOf="@id/f40" />
+
+<TextView android:id="@+id/f42" style="@style/GameField" android:text="42" android:tag="42"
+    app:layout_constraintLeft_toRightOf="@id/f41" app:layout_constraintTop_toTopOf="@id/f41" />
+
+<TextView android:id="@+id/f43" style="@style/GameField" android:text="43" android:tag="43"
+    app:layout_constraintLeft_toRightOf="@id/f42" app:layout_constraintTop_toTopOf="@id/f42" />
+
+<TextView android:id="@+id/f44" style="@style/GameField" android:text="44" android:tag="44"
+    app:layout_constraintTop_toBottomOf="@id/f43" app:layout_constraintLeft_toLeftOf="@id/f43" />
+
+<TextView android:id="@+id/f45" style="@style/GameField" android:text="45" android:tag="45"
+    app:layout_constraintTop_toBottomOf="@id/f44" app:layout_constraintLeft_toLeftOf="@id/f44" />
+
+<TextView android:id="@+id/f46" style="@style/GameField" android:text="46" android:tag="46"
+    app:layout_constraintRight_toLeftOf="@id/f45" app:layout_constraintTop_toTopOf="@id/f45" />
+
+<TextView android:id="@+id/f47" style="@style/GameField" android:text="47" android:tag="47"
+    app:layout_constraintTop_toBottomOf="@id/f46" app:layout_constraintLeft_toLeftOf="@id/f46" />
+
+<TextView android:id="@+id/f48" style="@style/GameField" android:text="48" android:tag="48"
+    app:layout_constraintTop_toBottomOf="@id/f47" app:layout_constraintLeft_toLeftOf="@id/f47" />
+
+<TextView android:id="@+id/f49" style="@style/GameField" android:text="49" android:tag="49"
+    app:layout_constraintTop_toBottomOf="@id/f48" app:layout_constraintLeft_toLeftOf="@id/f48" />
+
+<TextView android:id="@+id/f50" style="@style/GameField" android:text="50" android:tag="50"
+    app:layout_constraintLeft_toRightOf="@id/f49" app:layout_constraintTop_toTopOf="@id/f49" />
+
+<TextView android:id="@+id/f51" style="@style/GameField" android:text="51" android:tag="51"
+    app:layout_constraintLeft_toRightOf="@id/f50" app:layout_constraintTop_toTopOf="@id/f50" />
+
+<TextView android:id="@+id/f52" style="@style/GameField" android:text="52" android:tag="52"
+    app:layout_constraintLeft_toRightOf="@id/f51" app:layout_constraintTop_toTopOf="@id/f51" />
+
+<TextView android:id="@+id/f53" style="@style/GameField" android:text="53" android:tag="53"
+    app:layout_constraintLeft_toRightOf="@id/f52" app:layout_constraintTop_toTopOf="@id/f52" />
+
+<TextView android:id="@+id/f54" style="@style/GameField" android:text="54" android:tag="54"
+    app:layout_constraintLeft_toRightOf="@id/f53" app:layout_constraintTop_toTopOf="@id/f53" />
+
+<TextView android:id="@+id/f55" style="@style/GameField" android:text="55" android:tag="55"
+    app:layout_constraintLeft_toRightOf="@id/f54" app:layout_constraintTop_toTopOf="@id/f54" />
+
+<TextView android:id="@+id/f56" style="@style/GameField" android:text="56" android:tag="56"
+    app:layout_constraintLeft_toRightOf="@id/f55" app:layout_constraintTop_toTopOf="@id/f55" />
+
+<TextView android:id="@+id/f57" style="@style/GameField" android:text="57" android:tag="57"
+    app:layout_constraintLeft_toRightOf="@id/f56" app:layout_constraintTop_toTopOf="@id/f56" />
+
+<TextView android:id="@+id/f58" style="@style/GameField" android:text="58" android:tag="58"
+    app:layout_constraintTop_toTopOf="parent" app:layout_constraintLeft_toLeftOf="parent"
+    android:layout_marginTop="35dp" android:layout_marginStart="410dp" />
+
+<TextView android:id="@+id/f59" style="@style/GameField" android:text="59" android:tag="59"
+    app:layout_constraintLeft_toRightOf="@id/f58" app:layout_constraintTop_toTopOf="@id/f58" />
+
+<TextView android:id="@+id/f60" style="@style/GameField" android:text="60" android:tag="60"
+    app:layout_constraintLeft_toRightOf="@id/f59" app:layout_constraintTop_toTopOf="@id/f59" />
+
+<TextView android:id="@+id/f61" style="@style/GameField" android:text="61" android:tag="61"
+    app:layout_constraintLeft_toRightOf="@id/f60" app:layout_constraintTop_toTopOf="@id/f60" />
+
+<TextView android:id="@+id/f62" style="@style/GameField" android:text="62" android:tag="62"
+    app:layout_constraintLeft_toRightOf="@id/f61" app:layout_constraintTop_toTopOf="@id/f61" />
+
+<TextView android:id="@+id/f63" style="@style/GameField" android:text="63" android:tag="63"
+    app:layout_constraintLeft_toRightOf="@id/f62" app:layout_constraintTop_toTopOf="@id/f62" />
+
+<TextView android:id="@+id/f64" style="@style/GameField" android:text="64" android:tag="64"
+    app:layout_constraintLeft_toRightOf="@id/f63" app:layout_constraintTop_toTopOf="@id/f63" />
+
+<TextView android:id="@+id/f65" style="@style/GameField" android:text="65" android:tag="65"
+    app:layout_constraintLeft_toRightOf="@id/f64" app:layout_constraintTop_toTopOf="@id/f64" />
+
+<TextView android:id="@+id/f66" style="@style/GameField" android:text="66" android:tag="66"
+    app:layout_constraintLeft_toRightOf="@id/f65" app:layout_constraintTop_toTopOf="@id/f65" />
+
+<TextView android:id="@+id/f67" style="@style/GameField" android:text="67" android:tag="67"
+    app:layout_constraintLeft_toRightOf="@id/f66" app:layout_constraintTop_toTopOf="@id/f66" />
+
+<TextView android:id="@+id/f68" style="@style/GameField" android:text="68" android:tag="68"
+    app:layout_constraintLeft_toRightOf="@id/f67" app:layout_constraintTop_toTopOf="@id/f67" />
+
+<TextView android:id="@+id/f69" style="@style/GameField" android:text="69" android:tag="69"
+    app:layout_constraintTop_toBottomOf="@id/f68" app:layout_constraintLeft_toLeftOf="@id/f68" />
+
+<TextView android:id="@+id/f70" style="@style/GameField" android:text="70" android:tag="70"
+    app:layout_constraintTop_toBottomOf="@id/f69" app:layout_constraintLeft_toLeftOf="@id/f69" />
+
+<TextView android:id="@+id/f71" style="@style/GameField" android:text="71" android:tag="71"
+    app:layout_constraintTop_toTopOf="parent" app:layout_constraintLeft_toLeftOf="parent"
+    android:layout_marginTop="190dp" android:layout_marginStart="215dp" />
+
+<TextView android:id="@+id/f72" style="@style/GameField" android:text="72" android:tag="72"
+    app:layout_constraintTop_toBottomOf="@id/f71" app:layout_constraintLeft_toLeftOf="@id/f71" />
+
+<TextView android:id="@+id/f73" style="@style/GameField" android:text="73" android:tag="73"
+    app:layout_constraintTop_toBottomOf="@id/f72" app:layout_constraintLeft_toLeftOf="@id/f72" />
+
+<TextView android:id="@+id/f74" style="@style/GameField" android:text="74" android:tag="74"
+    app:layout_constraintTop_toBottomOf="@id/f73" app:layout_constraintLeft_toLeftOf="@id/f73" />
+
+<TextView android:id="@+id/f75" style="@style/GameField" android:text="75" android:tag="75"
+    app:layout_constraintRight_toLeftOf="@id/f74" app:layout_constraintTop_toTopOf="@id/f74" />
+
+<TextView android:id="@+id/f76" style="@style/GameField" android:text="76" android:tag="76"
+    app:layout_constraintRight_toLeftOf="@id/f75" app:layout_constraintTop_toTopOf="@id/f75" />
+
+<TextView android:id="@+id/f77" style="@style/GameField" android:text="77" android:tag="77"
+    app:layout_constraintRight_toLeftOf="@id/f76" app:layout_constraintTop_toTopOf="@id/f76" />
+
+<TextView android:id="@+id/f84" style="@style/GameField" android:text="84" android:tag="84"
+    app:layout_constraintTop_toBottomOf="@id/f83" app:layout_constraintLeft_toLeftOf="@id/f83" />
+
+<TextView android:id="@+id/f85" style="@style/GameField" android:text="85" android:tag="85"
+    app:layout_constraintLeft_toRightOf="@id/f84" app:layout_constraintTop_toTopOf="@id/f84" />
+
+<TextView android:id="@+id/f91" style="@style/GameField" android:text="91" android:tag="91"
+    app:layout_constraintLeft_toRightOf="@id/f90" app:layout_constraintBottom_toTopOf="@id/f90" android:layout_marginBottom="5dp" />
+
+<TextView android:id="@+id/f92" style="@style/GameField" android:text="92" android:tag="92"
+    app:layout_constraintLeft_toRightOf="@id/f91" app:layout_constraintTop_toTopOf="@id/f91" />
+
+<TextView android:id="@+id/f93" style="@style/GameField" android:text="93" android:tag="93"
+    app:layout_constraintLeft_toRightOf="@id/f92" app:layout_constraintTop_toTopOf="@id/f92" />
+
+<TextView android:id="@+id/f94" style="@style/GameField" android:text="94" android:tag="94"
+    app:layout_constraintTop_toTopOf="parent" app:layout_constraintLeft_toLeftOf="parent"
+    android:layout_marginTop="160dp" android:layout_marginStart="410dp" />
+
+<TextView android:id="@+id/f100" style="@style/GameField" android:text="100" android:tag="100"
+    app:layout_constraintTop_toBottomOf="@id/f93" app:layout_constraintLeft_toLeftOf="@id/f93"
+    android:layout_marginTop="30dp" />
+
+<TextView android:id="@+id/f101" style="@style/GameField" android:text="101" android:tag="101"
+    app:layout_constraintTop_toBottomOf="@id/f100" app:layout_constraintLeft_toLeftOf="@id/f100" />
+
+<TextView android:id="@+id/f102" style="@style/GameField" android:text="102" android:tag="102"
+    app:layout_constraintTop_toBottomOf="@id/f101" app:layout_constraintLeft_toLeftOf="@id/f101" />
+
+<TextView android:id="@+id/f103" style="@style/GameField" android:text="103" android:tag="103"
+    app:layout_constraintTop_toBottomOf="@id/f102" app:layout_constraintLeft_toLeftOf="@id/f102" />
+
+<TextView android:id="@+id/f104" style="@style/GameField" android:text="104" android:tag="104"
+    app:layout_constraintLeft_toRightOf="@id/f103" app:layout_constraintTop_toTopOf="@id/f103" />
+
+<TextView android:id="@+id/f105" style="@style/GameField" android:text="105" android:tag="105"
+    app:layout_constraintLeft_toRightOf="@id/f104" app:layout_constraintTop_toTopOf="@id/f104" />
+
+<TextView android:id="@+id/f106" style="@style/GameField" android:text="106" android:tag="106"
+    app:layout_constraintLeft_toRightOf="@id/f105" app:layout_constraintTop_toTopOf="@id/f105" />
+
+<TextView android:id="@+id/f107" style="@style/GameField" android:text="107" android:tag="107"
+    app:layout_constraintLeft_toRightOf="@id/f106" app:layout_constraintTop_toTopOf="@id/f106" />
+
+<TextView android:id="@+id/f108" style="@style/GameField" android:text="108" android:tag="108"
+    app:layout_constraintTop_toTopOf="parent" app:layout_constraintLeft_toLeftOf="parent"
+    android:layout_marginTop="225dp" android:layout_marginStart="530dp" />
+
+<TextView android:id="@+id/f109" style="@style/GameField" android:text="109" android:tag="109"
+    app:layout_constraintLeft_toRightOf="@id/f108" app:layout_constraintTop_toTopOf="@id/f108" />
+
+<TextView android:id="@+id/f110" style="@style/GameField" android:text="110" android:tag="110"
+    app:layout_constraintLeft_toRightOf="@id/f109" app:layout_constraintTop_toTopOf="@id/f109" />
+
+<TextView android:id="@+id/f111" style="@style/GameField" android:text="111" android:tag="111"
+    app:layout_constraintLeft_toRightOf="@id/f110" app:layout_constraintTop_toTopOf="@id/f110" />
+
+<TextView android:id="@+id/f112" style="@style/GameField" android:text="112" android:tag="112"
+    app:layout_constraintLeft_toRightOf="@id/f111" app:layout_constraintTop_toTopOf="@id/f111" />
+
+<TextView android:id="@+id/f113" style="@style/GameField" android:text="113" android:tag="113"
+    app:layout_constraintLeft_toRightOf="@id/f112" app:layout_constraintTop_toTopOf="@id/f112" />
+
+<TextView android:id="@+id/f114" style="@style/GameField" android:text="114" android:tag="114"
+    app:layout_constraintTop_toBottomOf="@id/f113" app:layout_constraintLeft_toLeftOf="@id/f113" android:layout_marginStart="45dp" />
+
+<TextView android:id="@+id/f115" style="@style/GameField" android:text="115" android:tag="115"
+    app:layout_constraintTop_toBottomOf="@id/f114" app:layout_constraintLeft_toLeftOf="@id/f114" />
+
+<TextView android:id="@+id/f116" style="@style/GameField" android:text="116" android:tag="116"
+    app:layout_constraintTop_toBottomOf="@id/f115" app:layout_constraintLeft_toLeftOf="@id/f115" />
+
+<TextView android:id="@+id/f117" style="@style/GameField" android:text="117" android:tag="117"
+    app:layout_constraintTop_toBottomOf="@id/f116" app:layout_constraintLeft_toLeftOf="@id/f116" />
+
+<TextView android:id="@+id/f118" style="@style/GameField" android:text="118" android:tag="118"
+    app:layout_constraintTop_toBottomOf="@id/f117" app:layout_constraintLeft_toLeftOf="@id/f117" />
+
+<TextView android:id="@+id/f119" style="@style/GameField" android:text="119" android:tag="119"
+    app:layout_constraintRight_toLeftOf="@id/f118" app:layout_constraintTop_toTopOf="@id/f118" />
+
+<TextView android:id="@+id/f120" style="@style/GameField" android:text="120" android:tag="120"
+    app:layout_constraintRight_toLeftOf="@id/f119" app:layout_constraintTop_toTopOf="@id/f119" />
+
+<TextView android:id="@+id/f121" style="@style/GameField" android:text="121" android:tag="121"
+    app:layout_constraintRight_toLeftOf="@id/f120" app:layout_constraintTop_toTopOf="@id/f120" />
+
+<TextView android:id="@+id/f122" style="@style/GameField" android:text="122" android:tag="122"
+    app:layout_constraintRight_toLeftOf="@id/f121" app:layout_constraintTop_toTopOf="@id/f121" />
+
+<TextView android:id="@+id/f123" style="@style/GameField" android:text="123" android:tag="123"
+    app:layout_constraintRight_toLeftOf="@id/f122" app:layout_constraintTop_toTopOf="@id/f122" />
+
+<TextView android:id="@+id/f124" style="@style/GameField" android:text="124" android:tag="124"
+    app:layout_constraintRight_toLeftOf="@id/f123" app:layout_constraintTop_toTopOf="@id/f123" />
+
+<TextView android:id="@+id/f125" style="@style/GameField" android:text="125" android:tag="125"
+    app:layout_constraintRight_toLeftOf="@id/f124" app:layout_constraintTop_toTopOf="@id/f124" />
+
+<TextView android:id="@+id/f126" style="@style/GameField" android:text="126" android:tag="126"
+    app:layout_constraintRight_toLeftOf="@id/f125" app:layout_constraintTop_toTopOf="@id/f125" />
+
+<TextView android:id="@+id/f132" style="@style/GameField" android:text="132" android:tag="132"
+    app:layout_constraintTop_toBottomOf="@id/f33" app:layout_constraintLeft_toLeftOf="@id/f33" />
+
+<TextView android:id="@+id/f133" style="@style/GameField" android:text="133" android:tag="133"
+    app:layout_constraintRight_toLeftOf="@id/f44" app:layout_constraintTop_toTopOf="@id/f44" />
+
+<TextView android:id="@+id/f134" style="@style/GameField" android:text="134" android:tag="134"
+    app:layout_constraintTop_toTopOf="parent" app:layout_constraintLeft_toLeftOf="parent"
+    android:layout_marginTop="470dp" android:layout_marginStart="125dp" />
+
+<TextView android:id="@+id/f135" style="@style/GameField" android:text="135" android:tag="135"
+    app:layout_constraintRight_toLeftOf="@id/f134" app:layout_constraintTop_toTopOf="@id/f134" />
+
+<TextView android:id="@+id/f136" style="@style/GameField" android:text="136" android:tag="136"
+    app:layout_constraintRight_toLeftOf="@id/f135" app:layout_constraintTop_toTopOf="@id/f135" />
+
+<TextView android:id="@+id/f137" style="@style/GameField" android:text="137" android:tag="137"
+    app:layout_constraintRight_toLeftOf="@id/f136" app:layout_constraintTop_toTopOf="@id/f136" />
+
+<TextView android:id="@+id/f138" style="@style/GameField" android:text="138" android:tag="138"
+    app:layout_constraintTop_toBottomOf="@id/f137" app:layout_constraintLeft_toLeftOf="@id/f137" />
+
+<TextView android:id="@+id/f139" style="@style/GameField" android:text="139" android:tag="139"
+    app:layout_constraintTop_toBottomOf="@id/f138" app:layout_constraintLeft_toLeftOf="@id/f138" />
+
+<TextView android:id="@+id/f140" style="@style/GameField" android:text="140" android:tag="140"
+    app:layout_constraintTop_toBottomOf="@id/f139" app:layout_constraintLeft_toLeftOf="@id/f139" />
+
+<TextView android:id="@+id/f141" style="@style/GameField" android:text="141" android:tag="141"
+    app:layout_constraintTop_toBottomOf="@id/f140" app:layout_constraintLeft_toLeftOf="@id/f140" />
+
+<TextView android:id="@+id/f142" style="@style/GameField" android:text="142" android:tag="142"
+    app:layout_constraintLeft_toRightOf="@id/f141" app:layout_constraintTop_toTopOf="@id/f141" />
+
+<TextView android:id="@+id/f149" style="@style/GameField" android:text="149" android:tag="149"
+    app:layout_constraintLeft_toRightOf="@id/f142" android:layout_marginStart="300dp" app:layout_constraintTop_toTopOf="@id/f142" />
+
+<TextView android:id="@+id/f150" style="@style/GameField" android:text="150" android:tag="150"
+    app:layout_constraintBottom_toTopOf="@id/f149" app:layout_constraintLeft_toLeftOf="@id/f149" />
+
+<TextView android:id="@+id/f151" style="@style/GameField" android:text="151" android:tag="151"
+    app:layout_constraintBottom_toTopOf="@id/f150" app:layout_constraintLeft_toLeftOf="@id/f150" />
+
+<TextView android:id="@+id/f157" style="@style/GameField" android:text="157" android:tag="157"
+    app:layout_constraintLeft_toRightOf="@id/f134" app:layout_constraintTop_toTopOf="@id/f134" />
+
+<TextView android:id="@+id/f158" style="@style/GameField" android:text="158" android:tag="158"
+    app:layout_constraintTop_toTopOf="parent" app:layout_constraintLeft_toLeftOf="parent"
+    android:layout_marginTop="475dp" android:layout_marginStart="310dp" />
+
+<TextView android:id="@+id/f161" style="@style/GameField" android:text="161" android:tag="161"
+    app:layout_constraintBottom_toTopOf="@id/f160" app:layout_constraintLeft_toLeftOf="@id/f160" />
+
+<TextView android:id="@+id/f162" style="@style/GameField" android:text="162" android:tag="162"
+    app:layout_constraintTop_toTopOf="parent" app:layout_constraintLeft_toLeftOf="parent"
+    android:layout_marginTop="550dp" android:layout_marginStart="310dp" />
+
+<TextView android:id="@+id/f167" style="@style/GameField" android:text="167" android:tag="167"
+    app:layout_constraintLeft_toRightOf="@id/f166" app:layout_constraintTop_toTopOf="@id/f166" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

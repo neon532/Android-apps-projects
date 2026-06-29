@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="@drawable/scrabble_helper_game">
+
+    <Button
+        android:id="@+id/btnBecomeTester"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:text="@string/btn_become_tester"
+        android:textSize="12sp"
+        android:backgroundTint="#8D6E3F"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="10dp"
+        style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/label_your_letters"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFD700"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="2"/>
+
+    <LinearLayout
+        android:id="@+id/rackContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="15dp">
+
+        <EditText android:id="@+id/tile_1" style="@style/ScrabbleTileStyle" android:importantForAutofill="no" />
+        <EditText android:id="@+id/tile_2" style="@style/ScrabbleTileStyle" android:importantForAutofill="no" />
+        <EditText android:id="@+id/tile_3" style="@style/ScrabbleTileStyle" android:importantForAutofill="no" />
+        <EditText android:id="@+id/tile_4" style="@style/ScrabbleTileStyle" android:importantForAutofill="no" />
+        <EditText android:id="@+id/tile_5" style="@style/ScrabbleTileStyle" android:importantForAutofill="no" />
+        <EditText android:id="@+id/tile_6" style="@style/ScrabbleTileStyle" android:importantForAutofill="no" />
+        <EditText android:id="@+id/tile_7" style="@style/ScrabbleTileStyle" android:importantForAutofill="no" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/label_board_letters"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFD700"
+        android:shadowColor="#000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="1"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/board_hint_info"
+        android:textSize="10sp"
+        android:textColor="#CCCCCC"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"/>
+
+    <LinearLayout
+        android:id="@+id/boardContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="20dp">
+
+        <EditText android:id="@+id/board_1" style="@style/ScrabbleTileStyle" android:backgroundTint="#B0BEC5" android:importantForAutofill="no" />
+        <EditText android:id="@+id/board_2" style="@style/ScrabbleTileStyle" android:backgroundTint="#B0BEC5" android:importantForAutofill="no" />
+        <EditText android:id="@+id/board_3" style="@style/ScrabbleTileStyle" android:backgroundTint="#B0BEC5" android:importantForAutofill="no" />
+        <EditText android:id="@+id/board_4" style="@style/ScrabbleTileStyle" android:backgroundTint="#B0BEC5" android:importantForAutofill="no" />
+        <EditText android:id="@+id/board_5" style="@style/ScrabbleTileStyle" android:backgroundTint="#B0BEC5" android:importantForAutofill="no" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="@string/btn_reset"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginEnd="5dp"
+            app:cornerRadius="10dp"/>
+
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="2"
+            android:text="@string/btn_search"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginStart="5dp"
+            app:cornerRadius="10dp"/>
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/searchProgressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:indeterminate="true"
+        android:visibility="gone"
+        android:indeterminateTint="#FFD700" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvResults"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:layout_marginTop="10dp"/>
+
+    <LinearLayout
+        android:id="@+id/layoutExchangeSuggestion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#CC2E1A05"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/tvExchangeLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/suggestion_prompt"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"/>
+
+            <Button
+                android:id="@+id/btnExchange"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_exchange"
+                android:textSize="12sp"
+                android:textColor="#FFD700"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                app:strokeColor="#FFD700"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvExchangeSuggestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFD700"
+            android:textSize="13sp"
+            android:textStyle="italic"
+            android:layout_marginBottom="10dp"
+            android:gravity="center"/>
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/themeSwitch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/label_dark_mode"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>

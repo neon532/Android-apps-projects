@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Etykieta z emoji ⚡ -->
+    <TextView
+        android:id="@+id/labelFlash"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡ Flash"
+        android:textSize="16sp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:layout_gravity="center_vertical" />
+
+    <!-- Spinner wyboru trybu błysku -->
+    <Spinner
+        android:id="@+id/flash_mode_spinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:spinnerMode="dropdown"
+        android:layout_gravity="center_vertical"
+        android:dropDownWidth="wrap_content"
+        android:padding="4dp" />
+
+</merge>

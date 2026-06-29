@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Przełącznik balansu bieli (🌤️ AUTO / KELVIN) -->
+    <ToggleButton
+        android:id="@+id/white_balance_toggle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textOn="🌤️ KELVIN"
+        android:textOff="🌤️ AUTO"
+        android:textSize="16sp"
+        android:padding="6dp"
+        android:layout_marginBottom="6dp"
+        android:gravity="center" />
+
+    <!-- Suwak temperatury barwowej -->
+    <SeekBar
+        android:id="@+id/kelvin_seekbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Etykieta temperatury (np. 5500K) -->
+    <TextView
+        android:id="@+id/kelvin_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5500K"
+        android:textSize="14sp"
+        android:textColor="@android:color/white"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="4dp"
+        android:visibility="gone" />
+
+</merge>

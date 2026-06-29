@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Przycisk wyboru przysłony (emoji 🔅) -->
+    <TextView
+        android:id="@+id/button_aperture"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:gravity="center"
+        android:text="🔅"
+        android:textSize="22sp"
+        android:contentDescription="F: AUTO"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:layout_gravity="center"
+        android:padding="8dp" />
+</merge>

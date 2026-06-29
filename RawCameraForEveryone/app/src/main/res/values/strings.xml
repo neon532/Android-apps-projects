@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RAW Camera for Everyone</string>
+    <string name="welcome_message">Welcome to RAW Camera!</string>
+    <string name="title_text">RAW camera for everyone</string>
+    <string name="start_button">Start</string>
+    <string name="copyright">© Rafał Kazimierz Gutkowski</string>
+    <string name="image_format">Image Format</string>
+    <string name="iso">ISO</string>
+    <string name="metering_mode">Metering Mode</string>
+
+</resources>

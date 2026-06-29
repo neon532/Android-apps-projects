@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RAW Kamera</string>
+    <string name="welcome_message">Witamy w RAW Kamera!</string>
+    <string name="title_text">RAW kamera dla każdego</string>
+    <string name="start_button">Start</string>
+    <string name="copyright">© Rafał Kazimierz Gutkowski</string>
+</resources>

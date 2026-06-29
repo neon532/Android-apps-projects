@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cameraContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="8dp">
+
+    <!-- Główna ogniskowa (natywny zoom) -->
+    <TextView
+        android:id="@+id/focalCircle"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/circle_background"
+        android:gravity="center"
+        android:text="26 mm"
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        android:padding="8dp" />
+
+    <!-- Separator / odstęp -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="8dp" />
+
+    <!-- Kontener na pozostałe ogniskowe (zoomy dodawane dynamicznie) -->
+    <LinearLayout
+        android:id="@+id/zoomContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Przycisk wyboru trybu zdjęć (emoji 📸) -->
+    <TextView
+        android:id="@+id/buttonPhotoMode"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:gravity="center"
+        android:text="📸"
+        android:textSize="24sp"
+        android:contentDescription="@string/photo_mode"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="8dp" />
+</merge>

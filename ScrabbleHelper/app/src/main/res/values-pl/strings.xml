@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pomocnik Scrabble</string>
+
+    <string name="btn_become_tester">Wsparcie</string>
+    <string name="label_your_letters">TWOJE LITERY</string>
+    <string name="btn_search">SZUKAJ SŁÓW</string>
+    <string name="btn_reset">RESET</string>
+    <string name="tab_mine">Moje</string>
+    <string name="tab_plus_one">+1 Litera</string>
+    <string name="label_dark_mode">TRYB CIEMNY</string>
+    <string name="label_board_letters">LITERY NA PLANSZY (DO DOSTAWIENIA)</string>
+    <string name="board_hint_info">(Wystarczy wpisać jedną literę, by połączyć)</string>
+    <string name="label_balanced_letters">Twoje litery są zbalansowane</string>
+    <string name="dialog_exchange_msg_simple">Wymiana litery (%1$s) może odblokować ok. 5 nowych wyrazów</string>
+
+    <string name="toast_min_letters">Wpisz minimum 3 litery</string>
+    <string name="toast_no_results">Brak słów w słowniku</string>
+    <string name="dialog_exchange_title">Wymień litery</string>
+    <string name="dialog_exchange_msg">Wymień %1$d litery:\n%2$s</string>
+    <string name="dialog_ok">OK</string>
+
+    <string name="btn_exchange">WYMIEŃ</string>
+    <string name="suggestion_prompt">Za mało propozycji? Sprawdź wymianę:</string>
+    <string name="tester_email_hint">Podaj swój Gmail</string>
+    <string name="tester_submit">Wyślij</string>
+    <string name="tester_error_email">Podaj poprawny e-mail</string>
+    <string name="tester_success">Zgłoszenie wysłane!</string>
+    <string name="tester_error_server">Błąd serwera</string>
+    <string name="tester_error_conn">Błąd połączenia</string>
+    <string name="tester_mail_body">Zgłoszenie wsparcia z wersji PL. Proszę o dodanie do grupy testerów.</string>
+
+    <string name="tester_disclaimer">Wsparcie i testy zamknięte: Ten projekt jest częścią mojej niezależnej pracy deweloperskiej.
+Jeśli chcesz wesprzeć aplikację i pomóc w jej publikacji w Google Play, możesz dołączyć do programu testów zamkniętych.
+
+Aby zaprosić Cię do testów zamkniętych w Google Play, potrzebuję adresu e-mail Gmail powiązanego z Twoim kontem Google.
+Adres e-mail zostanie użyty wyłącznie w celu dodania Cię do programu testowego i nie będzie wykorzystywany do żadnych innych celów.
+
+Jak działają testy zamknięte: Google Play wymaga aktywnego testowania aplikacji przed jej publikacją.
+Oznacza to, że testerzy powinni aktywnie korzystać z aplikacji przez co najmniej 14 dni.
+
+Aby ułatwić ten proces: aplikacja będzie wysyłać jedno przypomnienie dziennie po północy, powiadomienia służą wyłącznie do przypominania o udziale w testach, wszystkie powiadomienia można w każdej chwili wyłączyć w ustawieniach aplikacji.
+
+Twój udział bezpośrednio wspiera proces rozwoju aplikacji i pomaga spełnić wymagania Google Play dotyczące testów.</string>
+    <string name="tester_accept_send">AKCEPTUJĘ I WYSYŁAM</string>
+
+    <string name="support_disclaimer">Informacja: Dziękuję za poświęcony czas i wsparcie tego projektu.
+Twój adres Gmail zostanie jak najszybciej dodany do grupy testów zamkniętych w Google Play.
+
+Po otrzymaniu zaproszenia do testów pamiętaj, aby zainstalować lub zaktualizować aplikację za pośrednictwem Google Play, ponieważ aktywność testowa jest liczona wyłącznie dla wersji dostępnej w sklepie Google Play.
+
+Twój adres e-mail będzie wykorzystywany wyłącznie do celów testów beta, w tym do wysyłania zaproszeń do testów oraz ograniczonych informacji o nowych wersjach aplikacji.
+Adres e-mail nie będzie udostępniany osobom trzecim.</string>
+</resources>
